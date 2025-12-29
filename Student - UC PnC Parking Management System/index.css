@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    font-family: 'Rubik', sans-serif;
+    background: linear-gradient(
+        125deg,
+        rgba(1, 43, 8, 0.85),
+        rgba(255, 255, 233, 0.1),
+        rgba(1, 43, 8, 0.85)
+      ),
+      url(assets/pncPic.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+[class*="col"] {
+    /* border: 1px solid white; */
+    padding: 1.5rem 1.5rem;
+}
+
+.logo {
+    width: 1.5rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin: 0 0.5rem 0 0.25rem;
+    /* margin: 0 auto; */
+}
+
+.logo-text {
+    width: 10rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin-top: 0.25rem;
+}
+
+.logo-div {
+    display: flex;
+}
+
+h1, p, button {
+    font-family: 'Rubik', sans-serif;
+}
+
+.slots {
+    font-size: 14rem;
+    margin-bottom: -20px;
+}
+
+.slots-left {
+    font-size: 2.4rem;
+}
+
+.green {
+    color: #0b6630;
+}
+
+.white-bg {
+    background-color: white;
+}
+
+.white {
+    color: white;
+}
+
+.black {
+    color: #212121;
+}
+
+.white-container {
+    border-radius: 40px;
+    box-shadow: 0 0 40px 20px rgb(22, 79, 47, 0.8);
+    margin: 0 auto;
+}
+
+.greetings {
+    margin-bottom: 0px;
+}
+
+.register-btn {
+    width: 100%;
+    border: 0;
+    background-color: white;
+    box-shadow: 0 0 10px 0 rgb(255, 255, 255, 0.8);
+    color: #0b6630;
+    padding: 0.25rem;
+    border-radius: 15px;
+    font-size: 1.5rem;
+}
+
+.register-btn:active {
+    scale: 1.05;
+}
+

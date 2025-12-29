@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UC PnC Parking Management System</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="registrationPageStyles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+
+</head>
+<body>
+    <div class="container-sm" >
+        <div class="row">
+            <div class="col logo-div">
+                <img src="/assets/logo.png" class="img-fluid logo" alt="Dangal Spot Logo">
+                <img src="/assets/logoText.png" class="img-fluid logo-text" alt="Dangal Spot Text">                
+            </div>
+        </div>
+        <div class="row align-items-center" style="padding: 30px;">
+            <div class="container-fluid registration-form-label-container">
+                <div class="row">
+                    <div class="col text-center green registration-form-label">
+                        <h1 class="fw-bold remove-bottom-margin">Registration Form</h1>
+                        <p><em>Provide the necessary details to register.</em></p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center" style="padding:0 30px;">
+            <div class="container-fluid student-information-container" style="padding: 20px;">            
+                <div class="row">
+                    <div class="col">
+                        <label for="student-number" id="student-number-label">Student Number:</label>
+                    </div>
+                </div>
+                <div class="row margin-bottom">
+                    <div class="col">
+                        <input type="text" id="student-number" name="student-number" placeholder="Ex. 2201234" required>                
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <label for="student-first-name" id="student-first-name-label">First Name: </label>
+                    </div>
+                </div>     
+                <div class="row margin-bottom">
+                    <div class="col">
+                        <input type="text" id="student-first-name" name="student-first-name" placeholder="Ex. John Rodolf" required>                
+                    </div>
+                </div>     
+                <div class="row">
+                    <div class="col">
+                        <label for="student-middle-initial" id="student-middle-initial-label">Middle Initial: </label>
+                    </div>
+                </div>     
+                <div class="row margin-bottom">
+                    <div class="col">
+                        <input type="text" id="student-middle-initial" name="student-middle-initial" placeholder="Ex. M." required>                
+                    </div>
+                </div>     
+                <div class="row">
+                    <div class="col">
+                        <label for="student-last-name" id="student-last-name-label">Last Name: </label>
+                    </div>
+                </div>     
+                <div class="row margin-bottom">
+                    <div class="col">
+                        <input type="text" id="student-last-name" name="student-last-name" placeholder="Ex. Gobilab" required>                
+                    </div>
+                </div>    
+            </div>
+        </div>
+        <div class="row align-items-center" style="padding: 30px;">
+            <div class="container-fluid">
+                <div class="row scan-rfid-label-container">
+                    <div class="col text-center white">
+                        <h2 class="fw-bold">Scan Your RFID to Register</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="registrationPageScript.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+
+    
+</body>
+</html>

@@ -1,0 +1,129 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    font-family: 'Rubik', sans-serif;
+    background: linear-gradient(
+        125deg,
+        rgba(0, 0, 0, 0.85),
+        rgba(1, 43, 8, 0.6),
+        rgba(0, 0, 0, 0.7)
+      ),
+      url(assets/pncPic.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+[class*="col"] {
+    /* border: 1px solid white; */
+    padding: 1.5rem 1.5rem;
+}
+
+.logo {
+    width: 1.5rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin: 0 0.5rem 0 0.25rem;
+    /* margin: 0 auto; */
+}
+
+.logo-text {
+    width: 10rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin-top: 0.25rem;
+}
+
+.logo-div {
+    display: flex;
+}
+
+h1, p, button, input, label {
+    font-family: 'Rubik', sans-serif;
+}
+
+.slots {
+    font-size: 14rem;
+    margin-bottom: -20px;
+}
+
+.slots-left {
+    font-size: 2.4rem;
+}
+
+.green {
+    color: #0b6630;
+}
+
+.white-bg {
+    background-color: white;
+}
+
+.black-bg {
+    background-color: #212121;
+}
+
+.white {
+    color: white !important;
+}
+
+.black {
+    color: #212121;
+}
+
+.white-container {
+    border-radius: 40px;
+    box-shadow: 0 0 30px 0px rgb(255, 255, 255, 0.7);
+    margin: 0 auto;
+    border: 1.5px solid white;
+    background-color: rgba(33, 33, 33, 0.3);
+}
+
+
+input {
+    width: 100%;
+    margin: 5px auto 15px auto;
+    box-sizing: border-box;
+    color: white;
+}
+
+label {
+    font-size: 1.2rem;
+}
+
+.log-in-btn {
+    width: 100%;
+    border: 1px solid white;
+    background-color: white;
+    box-shadow: 0 0 10px 0 rgb(255, 255, 255, 0.8);
+    color: #0b6630;
+    padding: 0.25rem;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.form-label {
+    margin-bottom: 0;
+}
+
+.form-control {
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(33, 33, 33, 0.3) !important;
+}
+
+.log-in-btn:active {
+    scale: 1.05;
+}
+
+button {
+    width: 100%;
+    border: 0;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Rubik';
+    background-color: black;
+    color: white;
+}

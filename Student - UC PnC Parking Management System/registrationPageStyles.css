@@ -1,0 +1,111 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    font-family: 'Rubik', sans-serif;
+    background: linear-gradient(
+        125deg,
+        rgba(1, 43, 8, 0.85),
+        rgba(255, 255, 233, 0.1),
+        rgba(1, 43, 8, 0.85)
+      ),
+      url(assets/pncPic.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+h1,
+input,
+label,
+button,
+p {
+    font-family: 'Rubik', sans-serif;
+}
+
+.logo-div {
+    /* border: 1px solid white; */
+    padding: 1.5rem 1.5rem;
+}
+
+.logo {
+    width: 1.5rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin: 0 0.5rem 0 1rem;
+    /* margin: 0 auto; */
+}
+
+.logo-text {
+    width: 10rem; /* adjust this value as needed */
+    height: auto; /* keeps aspect ratio */
+    margin-top: 0.25rem;
+}
+
+.logo-div {
+    display: flex;
+}
+
+.registration-form-label-container {
+    border-radius: 15px;
+    box-shadow: 0 0 40px 0px rgb(22, 79, 47, 0.8);
+    margin: 0 auto;
+    background-color: white;
+    padding: 1rem 0 0.25rem 0;
+}
+
+.student-information-container {
+    border-radius: 15px;
+    box-shadow: 0 0 20px 0px rgb(22, 79, 47, 0.8);
+    margin: 0 auto;
+    background-color: white;
+    padding: 0.5rem 0 0.25rem 0;
+}
+
+.green {
+    color: #0b6630;
+}
+
+.divider {
+    width: 100%;
+    margin: -25px auto 30px auto;
+    height: 1px;
+    background-color: #212121;
+}
+
+label {
+    display: block;
+}
+
+input {
+    width: 100%;
+    /* margin: 5px auto 15px auto; */
+    box-sizing: border-box;
+    border: 1px solid #0b6630;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: #d4edda;
+}
+
+.margin-bottom {
+    /* border: 1px solid white; */
+    margin: 10px auto;
+}
+
+[class*="col"] {
+    /* border: 1px solid white; */
+    margin: 2px auto;
+}
+
+.scan-rfid-label-container{
+    border-radius: 10px;
+    margin: 0 auto;
+    padding: 1rem 0 0.25rem 0;    
+    border: 1px solid white;
+    color: white;
+}
+
+.remove-bottom-margin {
+    margin-bottom: 0;
+}
+
+
